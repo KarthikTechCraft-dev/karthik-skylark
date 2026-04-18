@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "6:10 Assistant | Ridgeway Overnight Review",
+  title: "Ridgeway Overnight Review",
   description:
     "An AI-first overnight intelligence workspace for Ridgeway Site operations.",
 };
